@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "language": "en",
+  "words": [
+    { "id": "Ant", "word": "Ant" },
+    { "id": "Bed", "word": "Bed" },
+    { "id": "Cat", "word": "Cat" },
+    { "id": "Dog", "word": "Dog" },
+    { "id": "Egg", "word": "Egg" },
+    { "id": "Flag", "word": "Flag" },
+    { "id": "Glass", "word": "Glass" },
+    { "id": "Horse", "word": "Horse" },
+    { "id": "Ink", "word": "Ink" },
+    { "id": "Jug", "word": "Jug" },
+    { "id": "Kangaroo", "word": "Kangaroo" },
+    { "id": "Lamp", "word": "Lamp" },
+    { "id": "Mouse", "word": "Mouse" },
+    { "id": "Nest", "word": "Nest" },
+    { "id": "Orange", "word": "Orange" },
+    { "id": "Pin", "word": "Pin" },
+    { "id": "Queen", "word": "Queen" },
+    { "id": "Umbrella", "word": "Umbrella" },
+    { "id": "Yacht", "word": "Yacht" },
+    { "id": "Rabbit", "word": "Rabbit" },
+    { "id": "Vest", "word": "Vest" },
+    { "id": "Zip", "word": "Zip" },
+    { "id": "Snake", "word": "Snake" },
+    { "id": "Window", "word": "Window" },
+    { "id": "Tree", "word": "Tree" },
+    { "id": "Box", "word": "Box" }
+  ]
+}
