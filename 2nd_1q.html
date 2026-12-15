@@ -1,0 +1,922 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Английские слова с картинками и озвучкой: 2-й класс, 1-я четверть">
+  <title>2-й класс 1-я четверть — English Cards</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      max-width: 72rem;
+      margin: 0 auto;
+      padding: 1.5rem 1rem 3rem;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.5;
+      color: #1f2937;
+      background: #f8fafc;
+    }
+
+    header {
+      margin-bottom: 1.25rem;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 1.5rem;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr));
+      gap: 1rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      padding: 0.75rem;
+      background: #fff;
+      border: 1px solid #e5e7eb;
+      border-radius: 1rem;
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1;
+      object-fit: contain;
+    }
+
+    .caption {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      margin-top: 0.6rem;
+    }
+
+    .word {
+      font-size: 1.15rem;
+      font-weight: 600;
+    }
+
+    .play {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex: none;
+      width: 2.75rem;
+      height: 2.75rem;
+      padding: 0;
+      border: 0;
+      border-radius: 50%;
+      background: #2563eb;
+      color: #fff;
+      cursor: pointer;
+    }
+
+    .play svg {
+      width: 1.5rem;
+      height: 1.5rem;
+      fill: currentColor;
+    }
+
+    .play .icon-stop {
+      display: none;
+    }
+
+    .play.is-playing {
+      background: #16a34a;
+    }
+
+    .play.is-playing .icon-play {
+      display: none;
+    }
+
+    .play.is-playing .icon-stop {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="icon-play" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></symbol>
+    <symbol id="icon-stop" viewBox="0 0 24 24"><path d="M7 7h10v10H7z"/></symbol>
+  </svg>
+
+  <header>
+    <h1>2-й класс 1-я четверть</h1>
+  </header>
+
+  <!-- Слова и их порядок взяты из kits/2nd_1q.json.
+       Для каждого слова: картинка icons/2nd_1q/<id>.png и звук audio/2nd_1q/<id>.mp3. -->
+  <ul class="cards">
+    <li class="card">
+      <img src="icons/2nd_1q/Ant.png" alt="Ant" width="640" height="640" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Ant.mp3" aria-label="Ant — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Ant</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Bed.png" alt="Bed" width="599" height="502" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Bed.mp3" aria-label="Bed — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Bed</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Cat.png" alt="Cat" width="453" height="428" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Cat.mp3" aria-label="Cat — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Cat</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Dog.png" alt="Dog" width="527" height="497" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Dog.mp3" aria-label="Dog — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Dog</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Egg.png" alt="Egg" width="640" height="640" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Egg.mp3" aria-label="Egg — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Egg</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Flag.png" alt="Flag" width="640" height="640" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Flag.mp3" aria-label="Flag — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Flag</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Glass.png" alt="Glass" width="640" height="640" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Glass.mp3" aria-label="Glass — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Glass</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Horse.png" alt="Horse" width="640" height="640" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Horse.mp3" aria-label="Horse — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Horse</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Ink.png" alt="Ink" width="640" height="640" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Ink.mp3" aria-label="Ink — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Ink</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Jug.png" alt="Jug" width="640" height="640" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Jug.mp3" aria-label="Jug — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Jug</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Kangaroo.png" alt="Kangaroo" width="640" height="640" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Kangaroo.mp3" aria-label="Kangaroo — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Kangaroo</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Lamp.png" alt="Lamp" width="640" height="640" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Lamp.mp3" aria-label="Lamp — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Lamp</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Mouse.png" alt="Mouse" width="640" height="640" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Mouse.mp3" aria-label="Mouse — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Mouse</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Nest.png" alt="Nest" width="640" height="640" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Nest.mp3" aria-label="Nest — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Nest</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Orange.png" alt="Orange" width="640" height="640" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Orange.mp3" aria-label="Orange — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Orange</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Pin.png" alt="Pin" width="640" height="640" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Pin.mp3" aria-label="Pin — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Pin</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Queen.png" alt="Queen" width="640" height="640" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Queen.mp3" aria-label="Queen — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Queen</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Umbrella.png" alt="Umbrella" width="640" height="640" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Umbrella.mp3" aria-label="Umbrella — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Umbrella</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Yacht.png" alt="Yacht" width="640" height="640" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Yacht.mp3" aria-label="Yacht — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Yacht</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Rabbit.png" alt="Rabbit" width="640" height="640" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Rabbit.mp3" aria-label="Rabbit — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Rabbit</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Vest.png" alt="Vest" width="640" height="640" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Vest.mp3" aria-label="Vest — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Vest</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Zip.png" alt="Zip" width="640" height="640" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Zip.mp3" aria-label="Zip — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Zip</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Snake.png" alt="Snake" width="640" height="640" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Snake.mp3" aria-label="Snake — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Snake</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Window.png" alt="Window" width="640" height="640" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Window.mp3" aria-label="Window — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Window</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Tree.png" alt="Tree" width="640" height="640" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Tree.mp3" aria-label="Tree — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Tree</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Box.png" alt="Box" width="640" height="640" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Box.mp3" aria-label="Box — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Box</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Fish.png" alt="Fish" width="180" height="87" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Fish.mp3" aria-label="Fish — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Fish</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Ship.png" alt="Ship" width="189" height="99" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Ship.mp3" aria-label="Ship — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Ship</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Sheep.png" alt="Sheep" width="250" height="99" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Sheep.mp3" aria-label="Sheep — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Sheep</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Dolphin.png" alt="Dolphin" width="301" height="99" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Dolphin.mp3" aria-label="Dolphin — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Dolphin</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Chicken.png" alt="Chicken" width="305" height="87" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Chicken.mp3" aria-label="Chicken — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Chicken</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Cheese.png" alt="Cheese" width="285" height="87" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Cheese.mp3" aria-label="Cheese — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Cheese</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Thumb.png" alt="Thumb" width="272" height="87" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Thumb.mp3" aria-label="Thumb — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Thumb</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Thimble.png" alt="Thimble" width="311" height="87" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Thimble.mp3" aria-label="Thimble — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Thimble</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Daddy.png" alt="Daddy" width="255" height="99" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Daddy.mp3" aria-label="Daddy — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Daddy</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Mummy.png" alt="Mummy" width="307" height="97" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Mummy.mp3" aria-label="Mummy — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Mummy</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Elephant.png" alt="Elephant" width="340" height="99" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Elephant.mp3" aria-label="Elephant — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Elephant</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Photo.png" alt="Photo" width="238" height="87" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Photo.mp3" aria-label="Photo — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Photo</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Grandma.png" alt="Grandma" width="348" height="87" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Grandma.mp3" aria-label="Grandma — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Grandma</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Grandpa.png" alt="Grandpa" width="328" height="99" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Grandpa.mp3" aria-label="Grandpa — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Grandpa</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Brother.png" alt="Brother" width="299" height="87" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Brother.mp3" aria-label="Brother — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Brother</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Sister.png" alt="Sister" width="239" height="87" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Sister.mp3" aria-label="Sister — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Sister</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Green.png" alt="Green" width="243" height="86" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Green.mp3" aria-label="Green — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Green</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Yellow.png" alt="Yellow" width="257" height="87" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Yellow.mp3" aria-label="Yellow — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Yellow</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Red.png" alt="Red" width="170" height="87" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Red.mp3" aria-label="Red — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Red</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Colour.png" alt="Colour" width="260" height="87" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Colour.mp3" aria-label="Colour — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Colour</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Brown.png" alt="Brown" width="255" height="85" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Brown.mp3" aria-label="Brown — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Brown</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Black.png" alt="Black" width="224" height="87" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Black.mp3" aria-label="Black — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Black</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Blue.png" alt="Blue" width="190" height="87" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Blue.mp3" aria-label="Blue — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Blue</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/White.png" alt="White" width="239" height="87" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/White.mp3" aria-label="White — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">White</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Radio.png" alt="Radio" width="231" height="87" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Radio.mp3" aria-label="Radio — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Radio</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Table.png" alt="Table" width="218" height="87" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Table.mp3" aria-label="Table — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Table</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Chair.png" alt="Chair" width="218" height="87" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Chair.mp3" aria-label="Chair — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Chair</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/House.png" alt="House" width="251" height="85" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/House.mp3" aria-label="House — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">House</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Bathroom.png" alt="Bathroom" width="372" height="87" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Bathroom.mp3" aria-label="Bathroom — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Bathroom</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Bedroom.png" alt="Bedroom" width="344" height="87" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Bedroom.mp3" aria-label="Bedroom — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Bedroom</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Kitchen.png" alt="Kitchen" width="297" height="87" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Kitchen.mp3" aria-label="Kitchen — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Kitchen</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Garden.png" alt="Garden" width="286" height="87" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Garden.mp3" aria-label="Garden — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Garden</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Door.png" alt="Door" width="202" height="85" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Door.mp3" aria-label="Door — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Door</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Bath.png" alt="Bath" width="198" height="87" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Bath.mp3" aria-label="Bath — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Bath</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Room.png" alt="Room" width="231" height="85" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Room.mp3" aria-label="Room — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Room</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Living_room.png" alt="Living room" width="640" height="599" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Living_room.mp3" aria-label="Living room — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Living room</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Family.png" alt="Family" width="261" height="99" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Family.mp3" aria-label="Family — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Family</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Tree_house.png" alt="Tree house" width="409" height="87" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Tree_house.mp3" aria-label="Tree house — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Tree house</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Clean.png" alt="Clean" width="228" height="87" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Clean.mp3" aria-label="Clean — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Clean</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Floor.png" alt="Floor" width="214" height="87" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Floor.mp3" aria-label="Floor — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Floor</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/She.png" alt="She" width="167" height="87" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/She.mp3" aria-label="She — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">She</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/He.png" alt="He" width="131" height="85" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/He.mp3" aria-label="He — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">He</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Me.png" alt="Me" width="140" height="85" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Me.mp3" aria-label="Me — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Me</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/I.png" alt="I" width="62" height="84" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/I.mp3" aria-label="I — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">I</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/In_the.png" alt="In the" width="238" height="87" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/In_the.mp3" aria-label="In the — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">In the</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/This_is.png" alt="This is" width="257" height="87" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/This_is.mp3" aria-label="This is — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">This is</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/Where_is.png" alt="Where is" width="337" height="87" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/Where_is.mp3" aria-label="Where is — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">Where is</span>
+      </div>
+    </li>
+    <li class="card">
+      <img src="icons/2nd_1q/This.png" alt="This" width="180" height="87" loading="lazy" decoding="async">
+      <div class="caption">
+        <button class="play" type="button" data-audio="audio/2nd_1q/This.mp3" aria-label="This — воспроизвести" aria-pressed="false">
+          <svg class="icon-play" aria-hidden="true"><use href="#icon-play"/></svg>
+          <svg class="icon-stop" aria-hidden="true"><use href="#icon-stop"/></svg>
+        </button>
+        <span class="word" lang="en">This</span>
+      </div>
+    </li>
+  </ul>
+
+  <script>
+    (function () {
+      "use strict";
+
+      var player = new Audio();
+      var active = null;
+      var request = 0;
+
+      // Подсвечивает кнопку играющей карточки; null снимает подсветку.
+      function setActive(button) {
+        if (active) {
+          active.classList.remove("is-playing");
+          active.setAttribute("aria-pressed", "false");
+        }
+        active = button;
+        if (button) {
+          button.classList.add("is-playing");
+          button.setAttribute("aria-pressed", "true");
+        }
+      }
+
+      player.addEventListener("ended", function () {
+        setActive(null);
+      });
+
+      player.addEventListener("error", function () {
+        setActive(null);
+      });
+
+      document.querySelectorAll(".play").forEach(function (button) {
+        button.addEventListener("click", function () {
+          var ticket = ++request;
+
+          // Повторное нажатие на играющую карточку останавливает звук.
+          if (active === button && !player.paused) {
+            player.pause();
+            player.currentTime = 0;
+            setActive(null);
+            return;
+          }
+
+          player.src = button.dataset.audio;
+          player.play().then(
+            function () {
+              if (ticket === request) {
+                setActive(button);
+              }
+            },
+            function () {
+              if (ticket === request) {
+                setActive(null);
+              }
+            }
+          );
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
